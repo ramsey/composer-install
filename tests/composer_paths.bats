@@ -126,7 +126,7 @@ test_composer_paths() {
         "${PROJECT_ROOT}/tests/fixtures/composer.phar"
 
     assert_line --regexp "^::debug::Composer path is '.*/fixtures/composer\.phar'$"
-    assert_line '::debug::Composer version 2.8.6 2025-02-25 13:03:50'
+    assert_line '::debug::Composer version 2.11.4 2026-12-09 16:36:26'
     assert_line --regexp "^::debug::Composer cache directory found at '.*'$"
     assert_line "::debug::File composer.json found at './composer.json'"
     assert_line "::debug::File composer.lock path computed as './composer.lock'"
